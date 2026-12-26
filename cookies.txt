@@ -1,0 +1,9 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+bulldrop.mobi	FALSE	/	TRUE	2147483647	spid	1798275399373_135839bef45cf86bb041f4392a965fae_1nmtg3dlrnf90kq4
+bulldrop.mobi	FALSE	/	FALSE	1798448198	INGRESSCOOKIE	"38dcde8f3cfae037"
+bulldrop.mobi	FALSE	/	FALSE	1829811399	userCountry	RU
+bulldrop.mobi	FALSE	/	FALSE	1829811399	unleash:sessionId	6920cf83-be4b-4b1a-8d74-5f29b5670223
+bulldrop.mobi	FALSE	/	FALSE		floating_widgets	%7B%7D

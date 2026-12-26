@@ -1,0 +1,1 @@
+import{_ as e,c as a,o as c,r as n,e as o}from"./Bwvw805W.js";const t="_cases_janl2_26",r={cases:t},l={};function _(s,d){return c(),a("div",{class:o(s.$style.cases)},[n(s.$slots,"default")],2)}const i={$style:r},f=Object.assign(e(l,[["render",_],["__cssModules",i]]),{__name:"HomeCasesContainer"});export{f as C};

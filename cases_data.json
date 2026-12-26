@@ -1,0 +1,6 @@
+[
+  {
+    "source": "inline:__NUXT__",
+    "data": "__NUXT__={};window.__NUXT__.config={public:{serverApiBase:\"http://bulldrop-api:8000/\",clientApiBase:\"\",imageBaseURL:\"https://ru-cdn.bulldrop.mobi\",fingerprintApiKey:\"AjOMzqDa19pQlv9PuGZ7\",recaptchaSiteKey:\"6LdE34stAAAAAPU0QM7H0A1eNl0ZKZYxAv6z6RH_\",frontendVersion:\"6874d476\",i18n:{baseUrl:\"https://bulldrop.mobi\",defaultLocale:\"en\",rootRedirect:\"\",redirectStatusCode:302,skipSettingLocaleOnNavigate:false,locales:[{code:\"ru\",language:\"ru-RU\"},{code:\"en\",language:\"en-US\"},{code:\"uz\",language:\"uz-UZ\"},{code:\"hi\",language:\"hi-IN\"},{code:\"pt\",language:\"pt-PT\"},{code:\"es\",language:\"es-ES\"},{code:\"kg\",language:\"ky-KG\"}],detectBrowserLanguage:false,experimental:{localeDetector:\"\",typedPages:true,typedOptionsAndMessages:false,alternateLinkCanonicalQueries:true,devCache:false,cacheLifetime:\"\",stripMessagesPayload:false,preload:false,strictSeo:false,nitroContextDetection:true,httpCacheDuration:10},domainLocales:{ru:{domain:\"\"},en:{domain:\"\"},uz:{domain:\"\"},hi:{domain:\"\"},pt:{domain:\"\"},es:{domain:\"\"},kg:{domain:\"\"}}}},app:{baseURL:\"/\",buildId:\"54412b4f-c2a0-4775-ae13-3d52c452b05e\",buildAssetsDir:\"/_nuxt/\",cdnURL:\"https://ru-cdn.bulldrop.mobi/_static/\"}}</script></body></html>"
+  }
+]
